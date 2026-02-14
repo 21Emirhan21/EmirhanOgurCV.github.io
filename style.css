@@ -1,0 +1,231 @@
+:root {
+    --sidebar-bg: #1a1a1a;
+    --accent-color: #e91e63; /* Canlı pembe tonu */
+    --text-dark: #333;
+    --text-muted: #666;
+    --border-color: #eee;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f5f5;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+    background: var(--white);
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    min-height: 100vh;
+}
+
+/* SIDEBAR STİLLERİ */
+.sidebar {
+    width: 32%;
+    background-color: var(--sidebar-bg);
+    color: var(--white);
+    padding: 40px 30px;
+    border-right: 6px solid var(--accent-color);
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    background: #444;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    border: 3px solid var(--accent-color);
+    overflow: hidden;
+}
+
+.profile-name {
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.sidebar-section {
+    margin-bottom: 30px;
+}
+
+.sidebar-section h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+.contact-list, .traits-list {
+    list-style: none;
+    font-size: 0.85rem;
+}
+
+.contact-list li, .traits-list li {
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.traits-list li::before {
+    content: "•";
+    color: var(--accent-color);
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+/* ANA İÇERİK STİLLERİ */
+.main-content {
+    width: 68%;
+    padding: 50px;
+}
+
+.main-header {
+    margin-bottom: 40px;
+}
+
+.main-header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-weight: 600;
+    color: var(--accent-color);
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+.school-info {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.content-section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    font-size: 1rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* TIMELINE STİLİ */
+.timeline-item {
+    position: relative;
+    padding-left: 25px;
+    border-left: 2px solid var(--border-color);
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -7px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: var(--accent-color);
+    border-radius: 50%;
+}
+
+.date {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--text-muted);
+    margin: 5px 0;
+}
+
+/* SKILLS STİLİ */
+.skill-item {
+    margin-bottom: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.progress-bg {
+    background: #eee;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.progress-fill {
+    background: var(--accent-color);
+    height: 100%;
+    border-radius: 4px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.tag {
+    background: #f0f0f0;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tag.highlight {
+    border: 1px solid var(--accent-color);
+    background: transparent;
+    color: var(--accent-color);
+}
+
+.project-box {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border-left: 4px solid #ddd;
+}
+
+.project-box h4 {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.project-box p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* MOBİL UYUM */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 0;
+    }
+    .sidebar, .main-content {
+        width: 100%;
+    }
+    .sidebar {
+        border-right: none;
+        border-bottom: 6px solid var(--accent-color);
+    }
+}
